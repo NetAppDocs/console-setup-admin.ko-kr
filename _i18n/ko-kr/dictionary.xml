@@ -1160,7 +1160,6 @@
   <block id="7fe4c05710aa3ce341a005ab26b2dfdf" category="list-text">Cloud Volumes ONTAP 의 경우 용량 기반 라이선싱만 지원됩니다.</block>
   <block id="a5d9109cf2a557dd2c28d954ee774fd8" category="list-text">Azure에서는 정부 지역과의 연간 계약이 지원되지 않습니다.</block>
   <block id="b650b6a0e30782e5c59c3db6f2644347" category="list-text">바이올</block>
-  <block id="762e4ad93da7526b1209d0aed9dd1b9d" category="paragraph">Cloud Volumes ONTAP 의 경우 BYOL에서는 용량 기반 라이선싱과 노드 기반 라이선싱이 모두 지원됩니다.</block>
   <block id="838ac5ba738d283ecc822963f2f2d06a" category="list-text">제한 모드를 시작하는 방법</block>
   <block id="999ae70b12514c648b606bf0f3afabcb" category="inline-link-macro">제한 모드를 시작하는 방법을 알아보세요</block>
   <block id="aa200c19289e5050e77edc0bccc67c2b" category="cell">제품 영역</block>
@@ -5253,9 +5252,7 @@
   <block id="a00e8da6f2ef49b19a8e29dabe72308c" category="cell">예* (ONTAP 온프레미스에서 ONTAP 온프레미스로 복제하는 경우에는 필요하지 않습니다)</block>
   <block id="cfab1ba8c67c7c838db98d666f02a132" category="cell">--</block>
   <block id="f4c24ff9a6eed35a6103620418728351" category="list-text">프라이빗 모드에서는 BYOL만 지원됩니다.</block>
-  <block id="060238ee46c683d291e5e6499562da94" category="paragraph">Cloud Volumes ONTAP BYOL의 경우 노드 기반 라이센스만 지원됩니다. 용량 기반 라이센스는 지원되지 않습니다. 아웃바운드 인터넷 연결을 사용할 수 없으므로 NetApp Console에서 Cloud Volumes ONTAP 라이센스 파일을 수동으로 업로드해야 합니다.</block>
   <block id="5f9f1c95fd759ee94e03d75b38ad2687" category="inline-link">라이센스를 추가하는 방법을 알아보십시오</block>
-  <block id="2930700c460007635353231a13984ee4" category="paragraph"><block ref="2930700c460007635353231a13984ee4" category="inline-link-rx"></block></block>
   <block id="c5aed2c864c903761bd0e24c92279350" category="list-text">온프레미스에 설치된 프라이빗 모드</block>
   <block id="1c6c64dc92029867c550924bc606f7a7" category="list-text">개인 모드에서 NetApp Backup and Recovery는 ONTAP 볼륨 데이터의 백업 및 복원만 지원합니다.<block ref="764b29f6c7a40f8d3e7ca63270cbd6c5" category="inline-link-rx"></block></block>
   <block id="1b021f96102834ba370c95f2fe7f48a9" category="list-text">애플리케이션 데이터 및 가상 머신 데이터의 백업 및 복원은 지원되지 않습니다.</block>
@@ -6801,4 +6798,6 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Console 애플리케이션(인터넷 또는 VM 액세스)</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">콘솔 로컬 배포 VM</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">관리 트래픽은 AutoSupport 메시지, Amazon S3 또는 Azure Blob Storage로의 Backup and Recovery 백업, 그리고 사용자가 구성한 대규모 언어 모델 엔드포인트에 대한 요청을 제외하고는 사용자 환경 내에 유지됩니다.</block>
+  <block id="bbb18ca21baab0f669c95eaeb534b782" category="paragraph">Cloud Volumes ONTAP의 경우 BYOL에서는 용량 기반 라이선스만 지원됩니다.</block>
+  <block id="dc95dbabe56c5787e70ac3ecfa6fafe5" category="paragraph"><block ref="dc95dbabe56c5787e70ac3ecfa6fafe5" category="inline-link-rx"></block></block>
 </blocks>

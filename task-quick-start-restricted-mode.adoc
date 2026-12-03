@@ -129,7 +129,7 @@ Licenses and subscriptions 관리
 
 * 바이올
 +
-Cloud Volumes ONTAP 의 경우 BYOL에서는 용량 기반 라이선싱과 노드 기반 라이선싱이 모두 지원됩니다.
+Cloud Volumes ONTAP의 경우 BYOL에서는 용량 기반 라이선스만 지원됩니다.
 
 
 | 아니요 
