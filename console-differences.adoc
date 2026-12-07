@@ -16,8 +16,8 @@ summary: 'NetApp Console(SaaS)과 ONTAP, StorageGRID 및 E-Series 시스템을 �
 [role="lead"]
 NetApp Console과 NetApp Console 로컬 배포를 비교하여 환경, 스토리지 시스템 및 데이터 서비스에 가장 적합한 방식을 결정하십시오. NetApp Console은 사용자가 환경에 배포하는 콘솔 에이전트를 사용합니다. 콘솔 로컬 배포는 정책 기반 스토리지 관리를 통해 온프레미스 ONTAP, StorageGRID 및 E-Series 시스템을 관리하는 에이전트 없는 가상 머신(VM)입니다.
 
-
-NOTE: 클라우드 및 온프레미스 환경을 관리하고 NetApp에서 플랫폼 인프라를 처리하도록 하려면 NetApp Console을 선택하십시오. 대규모 온프레미스 스토리지 환경을 관리하고 정책 기반 스토리지 관리 및 자체 인프라 내에 유지되는 관리 트래픽이 필요한 경우 NetApp Console 로컬 배포를 선택하십시오.
+[role="lead"]
+클라우드 및 온프레미스 환경을 관리하고 NetApp에서 플랫폼 인프라를 처리하도록 하려면 NetApp Console을 선택하십시오. 대규모 온프레미스 스토리지 환경을 관리하고 정책 기반 스토리지 관리 및 자체 인프라 내에 유지되는 관리 트래픽이 필요한 경우 NetApp Console 로컬 배포를 선택하십시오.
 
 
 

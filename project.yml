@@ -227,11 +227,9 @@ sidebar:
           - title: 백업 및 복구 역할
             url: "/reference-iam-backup-rec-roles.html"
           - title: Cloud Volumes ONTAP 역할
-            entries:
-            - title: Cloud Volumes ONTAP 역할
-              url: "/reference-iam-cvo-roles.html"
-            - title: Cloud Volumes ONTAP에 대한 역할 기반 액세스 설정
-              url: "/task-cvo-rbac-setup.html"
+            url: "/reference-iam-cvo-roles.html"
+          - title: Cloud Volumes ONTAP에 대한 역할 기반 액세스 설정
+            url: "/task-cvo-rbac-setup.html"
           - title: Data Classification 역할
             url: "/reference-iam-data-classification.html"
           - title: 재해 복구 역할
