@@ -6635,8 +6635,6 @@
   <block id="97f24ed31777b3bd8d26d07190c01fc3" category="section-title">3단계: 콘솔 에이전트 호스트 요구 사항 검토</block>
   <block id="401fbe89b6129733dcd495b05f8a1a32" category="paragraph">자체 Linux 호스트에 수동으로 설치하는 경우, 호스트가 필요한 OS, RAM 및 포트 요구 사항을 충족하는지 확인하십시오.</block>
   <block id="e9234a7a200b032764de1cd108d0a5d2" category="section-title">4단계: 수동 설치를 위해 Podman 또는 Docker Engine을 준비합니다</block>
-  <block id="d0efedf041f27035e90adb1c517cf0a5" category="inline-link-macro">수동 설치 주제</block>
-  <block id="94c21f3355f3f22bc150386d9456ba1d" category="paragraph">수동 설치의 경우, <block ref="814641b3d308e1c9e145ab80d889d6a3" category="inline-link-macro-rx"></block>의 지침에 따라 Podman 또는 Docker Engine을 설치하고 구성하십시오.</block>
   <block id="7d3013b86b31f6abc8d8edfaef3cdf74" category="section-title">5단계: 제한된 모드를 위한 네트워크 액세스 준비</block>
   <block id="d0735e693bbf835956a33a616cf9437d" category="list-text">제한된 모드에서 사용자는 콘솔 에이전트 VM에 연결된 브라우저를 통해 콘솔의 로컬 인터페이스에 액세스합니다. 사용자가 콘솔에서 특정 작업을 완료할 때 브라우저는 아래 나열된 엔드포인트에 연결할 수 있어야 합니다.</block>
   <block id="b455674e4a1b636fed9c3b9e02dddb12" category="cell">\https://services.cloud.netapp.com</block>
@@ -6800,4 +6798,8 @@
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">관리 트래픽은 AutoSupport 메시지, Amazon S3 또는 Azure Blob Storage로의 Backup and Recovery 백업, 그리고 사용자가 구성한 대규모 언어 모델 엔드포인트에 대한 요청을 제외하고는 사용자 환경 내에 유지됩니다.</block>
   <block id="bbb18ca21baab0f669c95eaeb534b782" category="paragraph">Cloud Volumes ONTAP의 경우 BYOL에서는 용량 기반 라이선스만 지원됩니다.</block>
   <block id="dc95dbabe56c5787e70ac3ecfa6fafe5" category="paragraph"><block ref="dc95dbabe56c5787e70ac3ecfa6fafe5" category="inline-link-rx"></block></block>
+  <block id="5db8c73abdb48d27c862a00a035b7535" category="paragraph">콘솔 에이전트를 설치하기 전에 Linux 호스트에 Podman 또는 Docker Engine을 설치하고 구성하십시오.</block>
+  <block id="08f35e050453e840086dfd7e393f18a9" category="inline-link-macro">Podman 또는 Docker Engine을 준비하는 방법을 알아보세요</block>
+  <block id="129cd6894a40db3d3bc1a393a88b4226" category="paragraph"><block ref="610d10c6b531ba356f6749dc5bc9836d" category="inline-link-macro-rx"></block>.</block>
+  <block id="0fb8093e702225dcd718b7941abb667f" category="paragraph">수동 설치의 경우, 콘솔 에이전트를 설치하기 전에 Linux 호스트에 Podman 또는 Docker Engine을 설치하십시오.</block>
 </blocks>
